@@ -1,16 +1,31 @@
-## Hi there 👋
+# 你好，我是 tian1158
 
-<!--
-**tian1158/tian1158** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+新手程序员，正在从零开始学编程。这个主页主要用来记录学习过程——写下的代码、踩过的坑、读过的项目，都放这儿。
 
-Here are some ideas to get you started:
+比起展示，更想多向大家学习。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 现在在做什么
+
+- **打基础**：编程语法、数据结构、命令行和 Git 的日常用法
+- **动手写**：把练习代码和小项目传上来，写完再改，改完再看
+- **读别人的代码**：从优秀的开源项目里学写法和工程习惯
+
+## 最近在做
+
+- 2026-12：从零跑通 Git 与 GitHub —— 配好提交身份、生成 SSH 密钥，完成第一次 clone / commit / push
+
+## 正在学
+
+- [ ] 一门主语言（还在选，先从能跑起来的小脚本开始）
+- [ ] 用 Git 管好每次改动，写清楚 commit message
+- [ ] 读懂一个开源项目的目录结构和 README
+
+## 关于这个主页
+
+内容会慢慢补。等手上攒出第一个像样的东西，会单独开仓库，把「它解决什么问题、怎么跑起来」写清楚。
+
+## 联系
+
+- GitHub：[@tian1158](https://github.com/tian1158)
